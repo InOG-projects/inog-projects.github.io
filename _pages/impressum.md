@@ -26,7 +26,7 @@ Jan Sroka (Kassenwart)
 
 E-Mail: {{ site.email }}<br>
 
-## 3. Registereintrag
+### 3. Registereintrag
 
 Vereinsregister: Amtsgericht Charlottenburg<br>
 Registernummer: VR 39597<br>
