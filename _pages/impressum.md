@@ -10,7 +10,7 @@ og_image: /assets/images/hero-inoeg_sw-p-500.png
 
 Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV
 
-## 1. Anbieter und Verantwortlicher
+### 1. Anbieter und Verantwortlicher
 
 Innovationsverbund Öffentliche Gesundheit e. V.<br>
 Singerstr. 109<br>
@@ -22,10 +22,9 @@ Bianca Kastl (1. Vorsitzende)<br>
 Tobias Opialla (2. Vorsitzender)<br>
 Jan Sroka (Kassenwart)
 
-## 2. Kontakt
+### 2. Kontakt
 
 E-Mail: {{ site.email }}<br>
-Telefon: +49 175 9601598
 
 ## 3. Registereintrag
 
