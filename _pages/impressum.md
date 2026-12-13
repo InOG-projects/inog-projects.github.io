@@ -32,7 +32,3 @@ Telefon: +49 175 9601598
 Vereinsregister: Amtsgericht Charlottenburg<br>
 Registernummer: VR 39597<br>
 Sitz des Vereins: Berlin
-
-## 4. Geltungsbereich
-
-Diese Anbieterkennzeichnung gilt für die Website und die App der EUDI-Studie. Informationen zur Verarbeitung personenbezogener Daten finden Sie in der [Datenschutzerklärung]({{ '/datenschutz/' | relative_url }}).
