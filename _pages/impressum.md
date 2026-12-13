@@ -8,25 +8,31 @@ redirect_from:
 og_image: /assets/images/hero-inoeg_sw-p-500.png
 ---
 
-Innovationsverbund Öffentliche Gesundheit e.V. vertreten durch:
+Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV
 
-Bianca Kastl (1. Vorsitzende)
+## 1. Anbieter und Verantwortlicher
 
-Tobias Opialla (2. Vorsitzender)
+Innovationsverbund Öffentliche Gesundheit e. V.<br>
+Singerstr. 109<br>
+10179 Berlin<br>
+Deutschland
 
+Vertreten durch den Vorstand:<br>
+Bianca Kastl (1. Vorsitzende)<br>
+Tobias Opialla (2. Vorsitzender)<br>
 Jan Sroka (Kassenwart)
 
-Kontakt: {{ site.email }}
+## 2. Kontakt
 
-Postanschrift:<br>
-Innovationsverbund Öffentliche Gesundheit e.V.<br>
-Singerstr. 109<br>
-10179 Berlin
+E-Mail: {{ site.email }}<br>
+Telefon: +49 175 9601598
 
-Geltungsbereich:
+## 3. Registereintrag
 
-Das obenstehende Impressum gilt für diese Webseite sowie die nachfolgend genannten Social-Media-Präsenzen:
+Vereinsregister: Amtsgericht Charlottenburg<br>
+Registernummer: VR 39597<br>
+Sitz des Vereins: Berlin
 
-- Twitter
+## 4. Geltungsbereich
 
-- LinkedIn
+Diese Anbieterkennzeichnung gilt für die Website und die App der EUDI-Studie. Informationen zur Verarbeitung personenbezogener Daten finden Sie in der [Datenschutzerklärung]({{ '/datenschutz/' | relative_url }}).
