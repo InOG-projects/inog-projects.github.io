@@ -51,10 +51,10 @@ FOSDEM Talk von [Gregor Bransky](https://geraffel.social/@littledetritus) und Am
 38C3 Talk von [Bianca Kastl](https://mastodon.social/@bkastl) und Martin Tschirsich vom 27.12.2024 <br> <br> [Slides hier herunterladen](/documents/38c3_epa_kastl_tschirsich.pdf)
 
 [Talk hier online schauen](https://media.ccc.de/v/38c3-konnte-bisher-noch-nie-gehackt-werden-die-elektronische-patientenakte-kommt-jetzt-fr-alle) <br> <br>
-Sicherheitsmängel begleiten die elektronischen Patientenakte (ePA) seit ihrer Einführung im Jahr 2020. Mit der Umstellung auf ein Opt-Out kommt die
+Sicherheitsmängel begleiten die elektronische Patientenakte (ePA) seit ihrer Einführung im Jahr 2020. Mit der Umstellung auf ein Opt-Out kommt die
 Patientenakte jetzt "für Alle": Gesundheitsdaten von über 70 Millionen in Deutschland Krankenversicherten werden dann ohne deren Zutun über Praxis- und
 Krankenhausgrenzen hinweg in einer zentralen Akte zusammengeführt. <br> <br> Doch auch die "ePA für Alle" kann die gegebenen Sicherheitsversprechen nicht
-einhalten. In ihrem Vortag auf dem 38. Chaos Communication Congress in Hamburg demonstrieren [Bianca Kastl](https://mastodon.social/@bkastl) und Martin Tschirsich, wie sich Dritte mit wenig
+einhalten. In ihrem Vortrag auf dem 38. Chaos Communication Congress in Hamburg demonstrieren [Bianca Kastl](https://mastodon.social/@bkastl) und Martin Tschirsich, wie sich Dritte mit wenig
 Aufwand Zugang zur ePA für Alle verschaffen können.
 
 - Die Sicherheitsforscher zeigen unter anderem, wie sie sich mit wenig Aufwand und zum wiederholten Mal gültige Heilberufs- und Praxisausweise sowie
@@ -84,7 +84,7 @@ Vertrauenswürdige digitale Infrastrukturen können nur entstehen, wenn der Ents
 
 #### Stellungnahme zur Anhörung Open Source
 
-Diese Stellungnahme umfasst sich mit verschiedenen Aspekten im Bereich Open Source, auch im staatlichen Kontext. <br> <br>
+Diese Stellungnahme befasst sich mit verschiedenen Aspekten im Bereich Open Source, auch im staatlichen Kontext. <br> <br>
 [Hier herunterladen](/documents/Stellungnahme-OpenSource-Kastl.pdf) <br> <br>
 
 #### The CRA - An Activists silver bullet
@@ -158,6 +158,6 @@ Gesundheit (InÖG) weiter ausgeführt und in eine Strategie integriert, die Ford
 
 #### SORMAS-Migrations-Leitfaden
 
-Das Bayerischen Staatsministerium für Gesundheit und Pflege, die Technischen Universität München und der Innovationsverbund Öffentliche Gesundheit haben in
+Das Bayerische Staatsministerium für Gesundheit und Pflege, die Technischen Universität München und der Innovationsverbund Öffentliche Gesundheit haben in
 Zusammenarbeit mit Modellgesundheitsämtern einen Leitfaden für die SORMAS Migration entwickelt. Die Anhänge des Dokuments stellen wir auf Anfrage gerne zur
 Verfügung. <br> <br> [Hier herunterladen](/documents/20210305-Migrationsleitfaden-SORMAS-v1.0.pdf) <br> <br>
