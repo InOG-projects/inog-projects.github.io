@@ -15,7 +15,6 @@ redirect_from:
 40C3 Talk von [Bianca Kastl](https://mastodon.social/@bkastl) vom 27.12.2026 <br> <br> [Slides hier herunterladen](/documents/40C3-EUDI-Wallet-Vortrag-stream_271226_bk.pdf)
 
 [Talk hier online schauen](https://media.ccc.de/v/40c3-3620-digitale-brieftaschen-fur-alle-wohin-fuhrt-die-eudi-wallet) <br> <br>
-[Talk im 40C3-Programm ansehen](https://events.ccc.de/congress/2026/hub/event/40c3-3620-digitale-brieftaschen-fur-alle-wohin-fuhrt-die-eudi-wallet/) <br> <br>
 
 #### 40C3 Talk: Ausweis bitte!
 
