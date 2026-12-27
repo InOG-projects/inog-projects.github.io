@@ -8,6 +8,24 @@ redirect_from:
   - /veroeffentlichungen.html
 ---
 
+## 2026
+
+#### 40C3 Talk: Digitale Brieftaschen für alle? Wohin führt die EUDI-Wallet?
+
+40C3 Talk von Bianca Kastl ([@bkastl@mastodon.social](https://mastodon.social/@bkastl)) <br> <br> [Talk im 40C3-Programm ansehen](https://events.ccc.de/congress/2026/hub/event/40c3-3620-digitale-brieftaschen-fur-alle-wohin-fuhrt-die-eudi-wallet/) <br> <br>
+
+#### 40C3 Talk: Ausweis bitte!
+
+40C3 Talk von Martin Tschirsich <br> <br> [Talk im 40C3-Programm ansehen](https://events.ccc.de/congress/2026/hub/event/40c3-3830-ausweis-bitte/) <br> <br>
+
+#### MRMCD Talk: Wie die ePA so die Wallet - Eine freundliche Einführung in unterkomplexe IT-Infrastrukturen
+
+MRMCD Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffel.social/@littledetritus)) <br> <br> [Talk hier online schauen](https://media.ccc.de/v/2026-779-wie-die-epa-so-die-wallet-eine-freundliche-einfuhrung-in-unterkomplexe-it-infrastrukturen) <br> <br>
+
+#### MRMCD Talk: The CRA: A key to a more resilient FOSS ecosystem
+
+MRMCD Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffel.social/@littledetritus)) <br> <br> [Talk hier online schauen](https://media.ccc.de/v/2026-765-the-cra-a-key-to-a-more-resilient-foss-ecosystem) <br> <br>
+
 ## 2025
 
 #### 39C3 Talk: Schlechte Karten: IT-Sicherheit im Jahr null der ePA für alle
