@@ -34,6 +34,10 @@ MRMCD Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffe
 
 [Talk hier online schauen](https://media.ccc.de/v/39c3-schlechte-karten-it-sicherheit-im-jahr-null-der-epa-fur-alle) <br> <br>
 
+#### FOSDEM Talk: Digital Identies in disarray
+
+FOSDEM Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffel.social/@littledetritus)) und Amelia Andersdotter <br> <br> [Talk hier online schauen](https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6510-digital-identies-in-disarray/) <br> <br>
+
 #### Offener Brief: Fünf Schritte zu mehr Vertrauen in die ePA
 
 [Link zum Offenen Brief](https://www.inoeg.de/offenerbrief-epa-2025/) <br> <br>
