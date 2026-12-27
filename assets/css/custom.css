@@ -57,3 +57,28 @@
 .content-box p {
   margin-bottom: 1em;
 }
+
+/* Grid placement of the supporter logos. The Webflow export sets it through an
+   id that two elements shared. */
+.customer--placed {
+  align-self: center;
+  justify-self: start;
+}
+
+@media screen and (max-width: 767px) {
+  .customer--placed {
+    justify-self: center;
+  }
+}
+
+/* Accessibility: links in running text must not rely on colour alone. */
+.content-box p a,
+.faqs-paragraph a,
+.paragraph-left a {
+  text-decoration: underline;
+}
+
+/* Accessibility: the export's 40 % grey is below the WCAG AA contrast ratio. */
+.customers-text {
+  color: #6b6b6b;
+}
