@@ -12,7 +12,7 @@ redirect_from:
 
 #### 40C3 Talk: Digitale Brieftaschen für alle? Wohin führt die EUDI-Wallet?
 
-40C3 Talk von Bianca Kastl ([@bkastl@mastodon.social](https://mastodon.social/@bkastl)) <br> <br> [Talk im 40C3-Programm ansehen](https://events.ccc.de/congress/2026/hub/event/40c3-3620-digitale-brieftaschen-fur-alle-wohin-fuhrt-die-eudi-wallet/) <br> <br>
+40C3 Talk von [Bianca Kastl](https://mastodon.social/@bkastl) <br> <br> [Talk im 40C3-Programm ansehen](https://events.ccc.de/congress/2026/hub/event/40c3-3620-digitale-brieftaschen-fur-alle-wohin-fuhrt-die-eudi-wallet/) <br> <br>
 
 #### 40C3 Talk: Ausweis bitte!
 
@@ -20,23 +20,23 @@ redirect_from:
 
 #### MRMCD Talk: Wie die ePA so die Wallet - Eine freundliche Einführung in unterkomplexe IT-Infrastrukturen
 
-MRMCD Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffel.social/@littledetritus)) <br> <br> [Talk hier online schauen](https://media.ccc.de/v/2026-779-wie-die-epa-so-die-wallet-eine-freundliche-einfuhrung-in-unterkomplexe-it-infrastrukturen) <br> <br>
+MRMCD Talk von [Gregor Bransky](https://geraffel.social/@littledetritus) <br> <br> [Talk hier online schauen](https://media.ccc.de/v/2026-779-wie-die-epa-so-die-wallet-eine-freundliche-einfuhrung-in-unterkomplexe-it-infrastrukturen) <br> <br>
 
 #### MRMCD Talk: The CRA: A key to a more resilient FOSS ecosystem
 
-MRMCD Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffel.social/@littledetritus)) <br> <br> [Talk hier online schauen](https://media.ccc.de/v/2026-765-the-cra-a-key-to-a-more-resilient-foss-ecosystem) <br> <br>
+MRMCD Talk von [Gregor Bransky](https://geraffel.social/@littledetritus) <br> <br> [Talk hier online schauen](https://media.ccc.de/v/2026-765-the-cra-a-key-to-a-more-resilient-foss-ecosystem) <br> <br>
 
 ## 2025
 
 #### 39C3 Talk: Schlechte Karten: IT-Sicherheit im Jahr null der ePA für alle
 
-39C3 Talk von Bianca Kastl vom 29.12.2025 <br> <br> [Slides hier herunterladen](/documents/39c3_bkastl_schlechte_karten_epa_opt_compressed_ccby.pdf)
+39C3 Talk von [Bianca Kastl](https://mastodon.social/@bkastl) vom 29.12.2025 <br> <br> [Slides hier herunterladen](/documents/39c3_bkastl_schlechte_karten_epa_opt_compressed_ccby.pdf)
 
 [Talk hier online schauen](https://media.ccc.de/v/39c3-schlechte-karten-it-sicherheit-im-jahr-null-der-epa-fur-alle) <br> <br>
 
 #### FOSDEM Talk: Digital Identies in disarray
 
-FOSDEM Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraffel.social/@littledetritus)) und Amelia Andersdotter <br> <br> [Talk hier online schauen](https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6510-digital-identies-in-disarray/) <br> <br>
+FOSDEM Talk von [Gregor Bransky](https://geraffel.social/@littledetritus) und Amelia Andersdotter <br> <br> [Talk hier online schauen](https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6510-digital-identies-in-disarray/) <br> <br>
 
 #### Offener Brief: Fünf Schritte zu mehr Vertrauen in die ePA
 
@@ -46,13 +46,13 @@ FOSDEM Talk von Gregor Bransky ([@littledetritus@geraffel.social](https://geraff
 
 #### 38C3 Talk: «Konnte bisher noch nie gehackt werden»: Die elektronische Patientenakte kommt – jetzt für alle
 
-38C3 Talk von Bianca Kastl und Martin Tschirsich vom 27.12.2024 <br> <br> [Slides hier herunterladen](/documents/38c3_epa_kastl_tschirsich.pdf)
+38C3 Talk von [Bianca Kastl](https://mastodon.social/@bkastl) und Martin Tschirsich vom 27.12.2024 <br> <br> [Slides hier herunterladen](/documents/38c3_epa_kastl_tschirsich.pdf)
 
 [Talk hier online schauen](https://media.ccc.de/v/38c3-konnte-bisher-noch-nie-gehackt-werden-die-elektronische-patientenakte-kommt-jetzt-fr-alle) <br> <br>
 Sicherheitsmängel begleiten die elektronischen Patientenakte (ePA) seit ihrer Einführung im Jahr 2020. Mit der Umstellung auf ein Opt-Out kommt die
 Patientenakte jetzt "für Alle": Gesundheitsdaten von über 70 Millionen in Deutschland Krankenversicherten werden dann ohne deren Zutun über Praxis- und
 Krankenhausgrenzen hinweg in einer zentralen Akte zusammengeführt. <br> <br> Doch auch die "ePA für Alle" kann die gegebenen Sicherheitsversprechen nicht
-einhalten. In ihrem Vortag auf dem 38. Chaos Communication Congress in Hamburg demonstrieren Bianca Kastl und Martin Tschirsich, wie sich Dritte mit wenig
+einhalten. In ihrem Vortag auf dem 38. Chaos Communication Congress in Hamburg demonstrieren [Bianca Kastl](https://mastodon.social/@bkastl) und Martin Tschirsich, wie sich Dritte mit wenig
 Aufwand Zugang zur ePA für Alle verschaffen können.
 
 - Die Sicherheitsforscher zeigen unter anderem, wie sie sich mit wenig Aufwand und zum wiederholten Mal gültige Heilberufs- und Praxisausweise sowie
@@ -89,6 +89,17 @@ Diese Stellungnahme umfasst sich mit verschiedenen Aspekten im Bereich Open Sour
 
 Thesenpapier zum Cyber Resilience Act und die Auswirkungen auf die Open-Source-Community (englisch). <br> <br> [Hier herunterladen](/documents/inoeg_cra.pdf)
 <br> <br>
+
+#### 1. Monat Ad-Hoc Technical Advisory Group EC - 02.07.2024
+
+Mit der geplanten technischen EU-Spezifikation der eIDAS2 Verordnung sind die in der Verordnung verbrieften Rechte der Bürger\*innen nicht umsetzbar. Weiterhin
+werden die Rechte auf pseudonyme Nutzung, auf Unbeobachtbarkeit und auf Unverknüpfbarkeit bei der Nutzung digitaler Identitäten bereits durch die Architektur
+systemisch verhindert. Nach fachlichem Konsens ist eine gesetzeskonforme Umsetzung mit Hilfe einer an die Verhältnisse angepassten Zeitplanung möglich und
+realistisch. Mit der aktuellen EU-Spezifikation hingegen wird keine gesetzeskonforme Umsetzung möglich sein. <br> <br>
+[Hier herunterladen](/documents/20240703-atag-1-monat-v0.9.1.pdf) <br> <br>
+Diese Stellungnahme wurde den Vertreter\*innen der demokratischen Parteien anlässlich der
+[69. Sitzung des Digitalausschusses zum Stand der Umsetzung der eIDAS-Verordnung](https://www.bundestag.de/dokumente/textarchiv/2024/kw27-pa-digitales-69-sitzung-1010242)
+und dem BMI zur Verfügung gestellt. <br> <br>
 
 #### Offener Brief von 23 Organisationen: Protest gegen die Beschädigung des Amtes des/der Bundesbeauftragten für Datenschutz und Informationsfreiheit
 
