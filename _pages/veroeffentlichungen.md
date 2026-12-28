@@ -18,7 +18,9 @@ redirect_from:
 
 #### 40C3 Talk: Ausweis bitte!
 
-40C3 Talk von Martin Tschirsich <br> <br> [Talk im 40C3-Programm ansehen](https://events.ccc.de/congress/2026/hub/event/40c3-3830-ausweis-bitte/) <br> <br>
+40C3 Talk von Martin Tschirsich vom 27.12.2026 <br> <br> [Slides hier herunterladen](/documents/40C3-Ausweis-bitte-Vortrag_271226_mt.pdf)
+
+[Talk hier online schauen](https://media.ccc.de/v/40c3-3830-ausweis-bitte) <br> <br>
 
 #### MRMCD Talk: Wie die ePA so die Wallet - Eine freundliche Einführung in unterkomplexe IT-Infrastrukturen
 
