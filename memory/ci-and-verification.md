@@ -13,6 +13,20 @@
 rbenv does exact-string matching on `.ruby-version`. A bare minor like `3.4` fails with `rbenv: version '3.4' is not installed` and blocks every `ruby`/`bundle`
 command. Use the installed patch version (e.g. `3.4.9`). `ruby/setup-ruby` in CI accepts the fully-qualified value fine.
 
+## Serving locally
+
+- A fresh worktree has the tracked `.bundle/config` (gems go to `vendor/bundle`) but no `vendor/bundle`, so `jekyll` is "command not found" until `bundle install` has run there. The install takes minutes: run it in the background.
+- After a Ruby patch bump, native gems in `vendor/bundle/ruby/<minor>.0` stay linked to the old Ruby. `bundle install` and `bundle check` report success, but `jekyll serve` fails with a `LoadError` ("linked to incompatible .../libruby"). `bundle pristine` rebuilds them.
+- Bound the readiness check on a backgrounded server (`curl --retry 30 --retry-connrefused --retry-max-time 60`) and read the server log when it fails. `--retry` alone has no time cap and hides a startup crash.
+
+## pa11y-ci counts axe "incomplete" results as errors
+
+The axe runner reports both `violations` and `incomplete` (checks axe cannot decide, e.g. contrast over a gradient or an overlapping element). An error in the pa11y-ci output is therefore not proof of a defect. Run axe directly and split the two lists before you describe or fix "contrast errors".
+
+## The deploy artifact drops dot-folders
+
+`actions/upload-pages-artifact` excludes dot-folders unless `include-hidden-files: true` is set (`.github/workflows/jekyll.yml`). Without it `.well-known/security.txt` returns 404 on the live site while the local build and html-proofer both pass.
+
 ## Verifying prettier: bypass the rtk proxy
 
 An `rtk` shell hook in this environment intercepts `prettier` invocations and can print a **masked/canned result** (e.g. "All files formatted correctly") while
